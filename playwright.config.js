@@ -1,5 +1,18 @@
-import { defineConfig } from '@playwright/test';
+import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
+  baseURL: 'https://eventhub.rahulshettyacademy.com',
+  testDir: './tests',
+  retries: 0,
   reporter: 'html',
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
+    /*{
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },*/
+  ],
 });
