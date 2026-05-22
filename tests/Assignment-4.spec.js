@@ -135,6 +135,5 @@ test('Assignment 4, Test 1', async ({page}) =>
         await expect(totalPaidAmount2).toBe(svalues[0]);
         await expect(page).not.toHaveURL(new RegExp('.*' + fvalues[4] + '$'));
 
-        await page.pause();
     }
 )
